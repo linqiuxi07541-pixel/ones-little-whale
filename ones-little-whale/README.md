@@ -9,7 +9,11 @@
 
 **v5.4.1 · 源码分享版**　仅适配 **AlphaPi One S / ESP32-S2 / 8 MB Flash / 2 MB PSRAM / 160 × 128 横屏**。AlphaPi One（S3）及普通 ESP32 触屏板不能直接使用。文中的屏幕来自固件渲染器和模拟存档。
 
-**新手刷机**　[复制给豆包或 WorkBuddy 的完整指令](AI-FLASH.md)。准备好电脑和 USB 数据线，先让助手检查型号、编译和备份，确认后再写入。
+**复制这一句给豆包或 WorkBuddy**　[刷机指南](AI-FLASH.md)
+
+```text
+请按 https://github.com/linqiuxi07541-pixel/anquange-ai 的刷机指南，先备份我的 AlphaPi One S，等我确认后再刷入《小鲸的小日子》。
+```
 
 [编译与备份](BUILD.md) · [素材与第三方说明](NOTICE.md) · [原版桌面](https://github.com/zhaohui384/AlphaPi-OneS-Desktop)
 

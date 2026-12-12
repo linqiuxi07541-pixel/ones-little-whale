@@ -1,26 +1,32 @@
-# 让豆包或 WorkBuddy 帮你刷入小鲸
+# 小鲸刷机指南 · v5.4.1
 
-**先看机身型号。** 本项目适配 AlphaPi **One S**，主控 ESP32-S2，8 MB 闪存、2 MB PSRAM，横屏 160 × 128。机身只写了 **One**、没有 S，或主控是 ESP32-S3，请先停下来核对型号。
-
-准备一台电脑、一根能传数据的 USB 线。给 One S 开机，接到电脑。打开你常用的 AI 助手，把下面**整段**复制进去。可以先让它检查环境，等它报告备份结果后再决定是否写入。
-
-## 复制这段给 AI
+**复制这一句给豆包或 WorkBuddy**
 
 ```text
-请帮我把「小鲸的小日子」v5.4.1 刷到我自己的 AlphaPi One S。我是新手，请用中文，一次只让我做一个需要手动操作的步骤。
+请按 https://github.com/linqiuxi07541-pixel/anquange-ai 的刷机指南，先备份我的 AlphaPi One S，等我确认后再刷入《小鲸的小日子》。
+```
 
-源码包
-https://github.com/linqiuxi07541-pixel/anquange-ai/raw/refs/heads/main/ones-little-whale-v5.4.1.zip
-SHA-256
-d4a0020a28f136bc0351208af815f49885dae028d97b6f8e6c395d4da070f34f
+准备一台电脑和一根 USB 数据线，给 One S 开机并接到电脑。下面的步骤供 AI 助手读取，不用逐条复制。
+
+## 给 AI 助手的操作步骤
+
+请用中文指导新手，每次只安排一个需要手动完成的步骤。仅适配 AlphaPi **One S**，横屏 160 × 128。机身只写了 **One**、没有 S，或主控是 ESP32-S3，请暂停并核对型号。
+
+[下载 v5.4.1 源码包](https://github.com/linqiuxi07541-pixel/anquange-ai/raw/refs/heads/main/ones-little-whale-v5.4.1.zip) · [项目说明](README.md) · [编译与备份命令](BUILD.md)
+
+源码包 SHA-256 为 `d4a0020a28f136bc0351208af815f49885dae028d97b6f8e6c395d4da070f34f`。
 
 1. 先告诉我你能否操作这台电脑的文件、终端和 USB 串口。如果只能聊天，请一步步指导我在本机操作，等我反馈结果再继续。不要把云端终端当成本机。
+
 2. 下载并核对上面的 SHA-256，解压后先读 ones-little-whale 目录里的 README.md 和 BUILD.md。核对设备确为 AlphaPi One S、ESP32-S2、8 MB Flash、2 MB PSRAM，确认实际串口。不要照抄示例端口，不要猜哪个按键是 BOOT。
-3. 在电脑上使用 Python 3.10+ 和 ESP-IDF 6.0.1。按说明运行 python prepare.py，再进入生成的 work 目录运行 idf.py -D IDF_TARGET=esp32s2 build。检查编译结果、应用大小和分区。源码 ZIP 不能直接刷。
-4. 写入前先将本机完整闪存备份到电脑上未使用过的文件名，确认大小为 8,388,608 字节，并用 verify-flash 和设备核对。不要上传备份、密码、密钥或设备标识。型号、端口、分区或备份有疑问就停下。
-5. 告诉我原系统、备份位置、校验结果、准备写哪些分区和可能丢失什么。等我明确说“确认写入”再动手。不做整片擦除。已确认原来就是引导和分区相同的小鲸旧版，才仅更新应用。首次安装按 BUILD.md 和本次生成的 build/flash_args 操作。
+
+3. 在电脑上使用 Python 3.10+ 和 ESP-IDF 6.0.1。按说明运行 `python prepare.py`，再进入生成的 `work` 目录运行 `idf.py -D IDF_TARGET=esp32s2 build`。检查编译结果、应用大小和分区。源码 ZIP 不能直接刷。
+
+4. 写入前先将本机完整闪存备份到电脑上未使用过的文件名，确认大小为 8,388,608 字节，并用 `verify-flash` 和设备核对。不要上传备份、密码、密钥或设备标识。型号、端口、分区或备份有疑问就停下。
+
+5. 告诉我原系统、备份位置、校验结果、准备写哪些分区和可能丢失什么。等我明确说“确认写入”再动手。不做整片擦除。已确认原来就是引导和分区相同的小鲸旧版，才仅更新应用。首次安装按 BUILD.md 和本次生成的 `build/flash_args` 操作。
+
 6. 写入后核对校验结果，指导我重启并检查房间、按键和存档。只有我确认设备正常启动后，才算完成实机验证。
-```
 
 ## 如果 AI 卡住了
 
