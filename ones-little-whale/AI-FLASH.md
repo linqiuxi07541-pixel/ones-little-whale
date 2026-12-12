@@ -3,7 +3,7 @@
 **复制这一句给豆包或 WorkBuddy**
 
 ```text
-请按 https://github.com/linqiuxi07541-pixel/anquange-ai 的刷机指南，先备份我的 AlphaPi One S，等我确认后再刷入《小鲸的小日子》。
+请按 https://github.com/linqiuxi07541-pixel/ones-little-whale 的刷机指南，先备份我的 AlphaPi One S，等我确认后再刷入《小鲸的小日子》。
 ```
 
 准备一台电脑和一根 USB 数据线，给 One S 开机并接到电脑。下面的步骤供 AI 助手读取，不用逐条复制。
@@ -12,7 +12,7 @@
 
 请用中文指导新手，每次只安排一个需要手动完成的步骤。仅适配 AlphaPi **One S**，横屏 160 × 128。机身只写了 **One**、没有 S，或主控是 ESP32-S3，请暂停并核对型号。
 
-[下载 v5.4.1 源码包](https://github.com/linqiuxi07541-pixel/anquange-ai/raw/refs/heads/main/ones-little-whale-v5.4.1.zip) · [项目说明](README.md) · [编译与备份命令](BUILD.md)
+[下载 v5.4.1 源码包](https://github.com/linqiuxi07541-pixel/ones-little-whale/raw/refs/heads/main/ones-little-whale-v5.4.1.zip) · [项目说明](README.md) · [编译与备份命令](BUILD.md)
 
 源码包 SHA-256 为 `d4a0020a28f136bc0351208af815f49885dae028d97b6f8e6c395d4da070f34f`。
 
@@ -30,7 +30,7 @@
 
 ## 如果 AI 卡住了
 
-- **打不开 GitHub**　自己[下载源码 ZIP](https://github.com/linqiuxi07541-pixel/anquange-ai/raw/refs/heads/main/ones-little-whale-v5.4.1.zip)，把下载位置告诉能操作电脑的助手。纯聊天模式可以复制 [BUILD.md](BUILD.md) 的文字给它。如果组装时下不到原版工程，按指南的 `--base` 方法指定本地原包。
+- **打不开 GitHub**　自己[下载源码 ZIP](https://github.com/linqiuxi07541-pixel/ones-little-whale/raw/refs/heads/main/ones-little-whale-v5.4.1.zip)，把下载位置告诉能操作电脑的助手。纯聊天模式可以复制 [BUILD.md](BUILD.md) 的文字给它。如果组装时下不到原版工程，按指南的 `--base` 方法指定本地原包。
 - **找不到设备**　先换一根确认能传数据的线，直接插电脑。拔插前后比较串口列表。无法确定目标就暂停，不要试写其他串口。
 - **只有 A/B/C/D 四个键**　有些批次没有独立 BOOT 键。先让助手按实际板型和 USB 识别结果判断。不要拆机短接或反复尝试不明按键组合。
 - **显示校验失败**　保留备份和报错，先检查连接和串口。不要继续擦除或覆盖原备份。发给 AI 的报错请先遮住个人信息。

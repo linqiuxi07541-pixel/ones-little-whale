@@ -12,7 +12,7 @@
 **复制这一句给豆包或 WorkBuddy**　[刷机指南](AI-FLASH.md)
 
 ```text
-请按 https://github.com/linqiuxi07541-pixel/anquange-ai 的刷机指南，先备份我的 AlphaPi One S，等我确认后再刷入《小鲸的小日子》。
+请按 https://github.com/linqiuxi07541-pixel/ones-little-whale 的刷机指南，先备份我的 AlphaPi One S，等我确认后再刷入《小鲸的小日子》。
 ```
 
 [编译与备份](BUILD.md) · [素材与第三方说明](NOTICE.md) · [原版桌面](https://github.com/zhaohui384/AlphaPi-OneS-Desktop)
