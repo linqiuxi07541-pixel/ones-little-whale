@@ -1,0 +1,22 @@
+# Reconstructed projects, ESP-IDF and firmware images
+/work*/
+/build/
+/managed_components/
+sdkconfig*
+*.private.*
+*.bin
+*.zip
+*.elf
+*.map
+*.log
+*.o
+*.exe
+*.pem
+*.key
+.env*
+.venv/
+__pycache__/
+backup*/
+test-data/
+.DS_Store
+Thumbs.db
